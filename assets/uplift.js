@@ -207,7 +207,7 @@
    doesn't run). After sending, the visitor can pick a time on the booking page. A page can hold the contact form inline
    with <div data-lead-form="contact"></div>; any element with data-lead="demo" or data-lead="contact" opens that form. */
 (function(){
-  var API="https://prosperasuite.com/api/method/prospera_realestate.property_portal.site_leads.submit";
+  var API="https://app.prosperasystems.com/api/method/prospera_realestate.property_portal.site_leads.submit";
   var BOOK="https://prospera.zohobookings.com/#/prosperasystems";
   var AR=(document.documentElement.lang||"").toLowerCase().indexOf("ar")===0;
   var T=AR?{
